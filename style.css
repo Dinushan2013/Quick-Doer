@@ -1,0 +1,122 @@
+/* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Header Section */
+header{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Main Title */
+header h1{
+    font-size: 3rem;
+    color: #38bdf8;
+    text-shadow: 0 0 15px rgba(56,189,248,0.8);
+}
+
+/* Subtitle */
+header p{
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    margin-top: 10px;
+}
+
+/* Headings */
+h1{
+    margin-top: 25px;
+    font-size: 2.2rem;
+    color: #facc15;
+}
+
+h2{
+    margin: 20px 0;
+    color: #22c55e;
+    font-size: 1.5rem;
+}
+
+h3{
+    margin-top: 20px;
+    color: #fb7185;
+}
+
+/* Paragraphs */
+p{
+    max-width: 900px;
+    margin: 15px auto;
+    background: rgba(255,255,255,0.06);
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    font-size: 1rem;
+}
+
+/* Horizontal Line */
+hr{
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #38bdf8, transparent);
+    margin: 30px auto;
+    width: 80%;
+}
+
+/* Link Button */
+a{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(37,99,235,0.5);
+}
+
+/* Hover Effect */
+a:hover{
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    box-shadow: 0 8px 25px rgba(56,189,248,0.8);
+}
+
+/* Responsive Design */
+@media(max-width: 768px){
+
+    header h1{
+        font-size: 2.2rem;
+    }
+
+    h1{
+        font-size: 1.8rem;
+    }
+
+    p{
+        font-size: 0.95rem;
+    }
+
+    a{
+        width: 90%;
+    }
+}
